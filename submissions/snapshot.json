@@ -3,16 +3,16 @@
   "content_id": "oop-python",
   "content_version": "1.0.0",
   "course_commit": "b16f5f599dca6e979ff3e2cce0c94661d670561f",
-  "generated_at": "2026-12-17T09:11:35Z",
+  "generated_at": "2026-12-17T09:12:07Z",
   "installation_id": "367df94d-7a3e-412f-b49d-8e2244d0bd20",
   "integrity_flags": [],
-  "log_head_hash": "4264ea22010b8f3ff83c7481b7a307ee26b18731ad8333190baa12a207b6fb4b",
-  "log_head_seq": 127,
-  "previous_commit": "0ed9d00533357bc57a99e1021467e5d8183ad9b8",
-  "previous_snapshot_hash": "d2777a3dfbf1524e97de7c983f5bb959aecf280e3ea2b4465be4d18994eff05f",
+  "log_head_hash": "52d1c40b6222e8d138014aeee7ea387f232612065989f22860a871c7f9e4aa9c",
+  "log_head_seq": 128,
+  "previous_commit": "35a8d215f88ae412957e134ef65dcda5976fdd95",
+  "previous_snapshot_hash": "cff695c7c5c088535a2edb929622c944a049149c87f0c40bd9fb8d1db2c04ff5",
   "sealed_count": 0,
   "sealed_head_sha256": null,
-  "snapshot_id": "3e2ecb6f-d3a9-4cde-828a-a6a2d7727fdd",
+  "snapshot_id": "8db72f9a-badd-44b9-8ba3-fb3946c44623",
   "snapshot_schema_version": "1.0",
   "summary": {
     "achievements": [
@@ -820,12 +820,15 @@
           },
           {
             "activity_id": "m6-version",
-            "attempts": 0,
-            "best_score": null,
-            "passed": false
+            "attempts": 1,
+            "best_score": {
+              "max": 2,
+              "score": 2
+            },
+            "passed": true
           }
         ],
-        "activities_passed": 2,
+        "activities_passed": 3,
         "activities_total": 17,
         "best_assessment": {
           "max": 10000,
@@ -834,7 +837,7 @@
         "module_id": "m6-advanced"
       }
     ],
-    "xp_total": 417
+    "xp_total": 422
   },
   "work_files": [
     "work/m1-classes-objects/m1-bank-account.py",
@@ -856,6 +859,7 @@
     "work/m5-dunder-methods/m5-linked-list.py",
     "work/m5-dunder-methods/m5-playlist.py",
     "work/m5-dunder-methods/m5-vector.py",
-    "work/m6-advanced/m6-fix-default.py"
+    "work/m6-advanced/m6-fix-default.py",
+    "work/m6-advanced/m6-version.py"
   ]
 }
