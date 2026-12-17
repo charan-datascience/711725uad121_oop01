@@ -3,16 +3,16 @@
   "content_id": "oop-python",
   "content_version": "1.0.0",
   "course_commit": "b16f5f599dca6e979ff3e2cce0c94661d670561f",
-  "generated_at": "2026-12-17T08:49:29Z",
+  "generated_at": "2026-12-17T08:50:34Z",
   "installation_id": "367df94d-7a3e-412f-b49d-8e2244d0bd20",
   "integrity_flags": [],
-  "log_head_hash": "c7c133200fcb6c4a191a5de377863f681d369708490951fdf2327ea7d0394f10",
-  "log_head_seq": 77,
-  "previous_commit": "34b66d184329e3548d1d898885411e1f74b4bfe8",
-  "previous_snapshot_hash": "d864368f7ca7b15084b4fa18ec1de9f3ce898b3a771a8d729374543a75501ba4",
+  "log_head_hash": "2aa7cdda2e437c728c0b00b1f764d9cdce7c344206243b4763c129f48fe34ed7",
+  "log_head_seq": 80,
+  "previous_commit": "6c8227f4c3839f0a60220a2c43dd094ead74b5ce",
+  "previous_snapshot_hash": "34a011e10a4761d23f7362f0989c44851d3b7f2bf7dd7d3192ffb34ef855601a",
   "sealed_count": 0,
   "sealed_head_sha256": null,
-  "snapshot_id": "a4a12038-207e-4392-a419-aa757ab1f0cf",
+  "snapshot_id": "79c05060-c1de-44d1-839b-1c5374b3c08d",
   "snapshot_schema_version": "1.0",
   "summary": {
     "achievements": [
@@ -444,9 +444,12 @@
         "activities": [
           {
             "activity_id": "m4-car",
-            "attempts": 0,
-            "best_score": null,
-            "passed": false
+            "attempts": 1,
+            "best_score": {
+              "max": 2,
+              "score": 2
+            },
+            "passed": true
           },
           {
             "activity_id": "m4-check-abstract",
@@ -468,9 +471,12 @@
           },
           {
             "activity_id": "m4-composition-wins",
-            "attempts": 0,
-            "best_score": null,
-            "passed": false
+            "attempts": 1,
+            "best_score": {
+              "max": 1,
+              "score": 1
+            },
+            "passed": true
           },
           {
             "activity_id": "m4-duck",
@@ -507,9 +513,12 @@
           },
           {
             "activity_id": "m4-match-isa-hasa",
-            "attempts": 0,
-            "best_score": null,
-            "passed": false
+            "attempts": 1,
+            "best_score": {
+              "max": 4,
+              "score": 4
+            },
+            "passed": true
           },
           {
             "activity_id": "m4-predict-abstract",
@@ -554,7 +563,7 @@
             "passed": true
           }
         ],
-        "activities_passed": 7,
+        "activities_passed": 10,
         "activities_total": 15,
         "best_assessment": null,
         "module_id": "m4-polymorphism-abstraction"
@@ -768,7 +777,7 @@
         "module_id": "m6-advanced"
       }
     ],
-    "xp_total": 285
+    "xp_total": 303
   },
   "work_files": [
     "work/m1-classes-objects/m1-bank-account.py",
@@ -782,6 +791,7 @@
     "work/m3-inheritance/m3-mixin.py",
     "work/m3-inheritance/m3-payroll.py",
     "work/m3-inheritance/m3-unique-list.py",
+    "work/m4-polymorphism-abstraction/m4-car.py",
     "work/m4-polymorphism-abstraction/m4-fix-abstract.py",
     "work/m4-polymorphism-abstraction/m4-shapes.py"
   ]
