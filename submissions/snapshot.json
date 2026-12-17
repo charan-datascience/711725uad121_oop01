@@ -3,16 +3,16 @@
   "content_id": "oop-python",
   "content_version": "1.0.0",
   "course_commit": "b16f5f599dca6e979ff3e2cce0c94661d670561f",
-  "generated_at": "2026-12-17T08:52:18Z",
+  "generated_at": "2026-12-17T08:55:06Z",
   "installation_id": "367df94d-7a3e-412f-b49d-8e2244d0bd20",
   "integrity_flags": [],
-  "log_head_hash": "3cf6ace48375d20a08683d77881fefd64bb6ed1af6f5874d88b32f7969086d40",
-  "log_head_seq": 82,
-  "previous_commit": "cf1d48518db751276de2a07802fd76487df6fa19",
-  "previous_snapshot_hash": "f33a4d8c73c639782582d510df50f82123b73272b03a20380d0e0c21272eb78a",
+  "log_head_hash": "6d0f0270982973a88f4d26bfc39df6d9593615e4b509f769701a42346f033106",
+  "log_head_seq": 94,
+  "previous_commit": "b32e6398e3ccf7d05f7766dd0ddd1dc0765e3235",
+  "previous_snapshot_hash": "e0a3dde1446572439202ed897662dacabd2ee5a1ae5dce09e0adaeb440448b44",
   "sealed_count": 0,
   "sealed_head_sha256": null,
-  "snapshot_id": "c29a7863-db6b-47b4-a94f-036aa4a75386",
+  "snapshot_id": "364e226c-5592-430e-bb0d-f6769724b50e",
   "snapshot_schema_version": "1.0",
   "summary": {
     "achievements": [
@@ -480,7 +480,7 @@
           },
           {
             "activity_id": "m4-duck",
-            "attempts": 1,
+            "attempts": 2,
             "best_score": {
               "max": 1,
               "score": 1
@@ -543,7 +543,7 @@
           },
           {
             "activity_id": "m4-predict-poly",
-            "attempts": 1,
+            "attempts": 2,
             "best_score": {
               "max": 1,
               "score": 1
@@ -571,7 +571,10 @@
         ],
         "activities_passed": 12,
         "activities_total": 15,
-        "best_assessment": null,
+        "best_assessment": {
+          "max": 8000,
+          "score": 8000
+        },
         "module_id": "m4-polymorphism-abstraction"
       },
       {
@@ -783,7 +786,7 @@
         "module_id": "m6-advanced"
       }
     ],
-    "xp_total": 315
+    "xp_total": 325
   },
   "work_files": [
     "work/m1-classes-objects/m1-bank-account.py",
