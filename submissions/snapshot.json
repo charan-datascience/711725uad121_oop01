@@ -3,16 +3,16 @@
   "content_id": "oop-python",
   "content_version": "1.0.0",
   "course_commit": "b16f5f599dca6e979ff3e2cce0c94661d670561f",
-  "generated_at": "2026-12-17T08:36:04Z",
+  "generated_at": "2026-12-17T08:36:31Z",
   "installation_id": "367df94d-7a3e-412f-b49d-8e2244d0bd20",
   "integrity_flags": [],
-  "log_head_hash": "bc2eddc7ce4f97d717bf040af5fab7355970895605bd7b55d514fae30cd0bed4",
-  "log_head_seq": 52,
-  "previous_commit": "e458751c3f70bf4330270df29572ea92868960f7",
-  "previous_snapshot_hash": "372db7ff83b93bad00ba08727d0ad79659e9a66649fa7e4129b872de4ab37b45",
+  "log_head_hash": "a9c440d736cd936d9a888634207c69cb202663374c9ff4d05eb71989d82948dd",
+  "log_head_seq": 54,
+  "previous_commit": "2a7f139a684fdf38f45ba53a279445df8e147542",
+  "previous_snapshot_hash": "3157438c946d8fe61c4d7848a2d094bbd92b4475da5c934988e9705cd9bf64f8",
   "sealed_count": 0,
   "sealed_head_sha256": null,
-  "snapshot_id": "fd479968-7f2b-417b-bb94-b891f6eb66a3",
+  "snapshot_id": "3b80466f-5082-4378-86e5-d0c3c3d29a26",
   "snapshot_schema_version": "1.0",
   "summary": {
     "achievements": [
@@ -360,8 +360,11 @@
           },
           {
             "activity_id": "m3-order-mro",
-            "attempts": 0,
-            "best_score": null,
+            "attempts": 1,
+            "best_score": {
+              "max": 1,
+              "score": 0
+            },
             "passed": false
           },
           {
@@ -375,9 +378,12 @@
           },
           {
             "activity_id": "m3-predict-chain",
-            "attempts": 0,
-            "best_score": null,
-            "passed": false
+            "attempts": 1,
+            "best_score": {
+              "max": 1,
+              "score": 1
+            },
+            "passed": true
           },
           {
             "activity_id": "m3-predict-diamond",
@@ -410,7 +416,7 @@
             "passed": false
           }
         ],
-        "activities_passed": 6,
+        "activities_passed": 7,
         "activities_total": 15,
         "best_assessment": null,
         "module_id": "m3-inheritance"
@@ -722,7 +728,7 @@
         "module_id": "m6-advanced"
       }
     ],
-    "xp_total": 197
+    "xp_total": 203
   },
   "work_files": [
     "work/m1-classes-objects/m1-bank-account.py",
